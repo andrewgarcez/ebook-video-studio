@@ -6,27 +6,10 @@ A local panel that takes an **e-book PDF** and turns it into **short videos**: s
 
 > Personal project in active development. Showcase repository: documentation only, the source code is kept private.
 
-## Features
-
-- Upload an e-book PDF and generate video scripts through an **assisted flow** (no paid API).
-- Scenes, editing, preview, MP4 render, captions and hashtags.
-- **Offline narration** with text timed to the voice.
-- Animated "stage" format with continuous scenery, icons and moving elements.
-- Channels (profile, logo, e-books per channel), idea bank and posting schedule.
-- Short-form and long-form video from the same e-book.
+## What it does
+- Turns an e-book PDF into short videos
+- Scripts, narration and captions, reviewed by a person before publishing
+- Posting schedule
 
 ## Tech stack
-
-Python · Streamlit · Pillow · NumPy · pypdf / pypdfium2 · Kokoro ONNX · pytest
-
-## Quality
-
-Automated test suite with 18 test modules.
-
-## Responsible use
-
-Reference videos from other creators are used only to study techniques, never copied. No earnings promises in the generated content.
-
-## Roadmap
-
-Product catalog, call to action, pinned comment, licensed soundtracks, 16:9 format and a 3D engine.
+Python · Streamlit · Pillow · pytest
